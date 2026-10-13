@@ -47,6 +47,17 @@ Most of my recent work is agentic AI: agents with custom tools, MCP servers, and
 
 <br />
 
+### Open source
+
+I pick open issues that have no pull request yet. I reproduce each one on the latest branch, and I ship the fix with failing-then-passing tests, the full project test suite, and measured before/after numbers in the pull request.
+
+| Project | Contribution | Status |
+| :-- | :-- | :-- |
+| [**cathrynlavery/diagram-design**](https://github.com/cathrynlavery/diagram-design) (52k ★) | [**#408**](https://github.com/cathrynlavery/diagram-design/pull/408): the packaged `self_check.py` now fails a diagram whose content falls outside its SVG `viewBox`. Before, a missing legend passed every check and was cut off without warning. The check uses only the Python standard library, skips hidden, clipped, and CSS-moved content, and gives 0 false positives on all 211 shipped diagrams. Closes [#406](https://github.com/cathrynlavery/diagram-design/issues/406). | Merged |
+| [**mksglu/context-mode**](https://github.com/mksglu/context-mode) (27k ★) | [**#1290**](https://github.com/mksglu/context-mode/pull/1290): the Claude Code `PreToolUse` hook, which runs on every tool call, no longer loads the SQLite session-database bundle. This saves 9 to 20 ms of CPU per call (10 to 13%), and the hook output stays byte-for-byte the same. Refs [#1261](https://github.com/mksglu/context-mode/issues/1261). | In review |
+
+<br />
+
 ### Experience
 
 | Role | Company | Period |
