@@ -1,0 +1,185 @@
+{
+  "handle": "oriastanjung",
+  "name": "O. Riastanjung",
+  "role": "Software Engineer at Quantum Teknologi",
+  "pitch": "I build AI agents and backend systems, and I code with agents: fast to write, always proven.",
+  "email": "oriastan999@gmail.com",
+  "links": {
+    "portfolio": "https://oriastanjung.vercel.app",
+    "linkedin": "https://linkedin.com/in/oriastanjung"
+  },
+  "avatar": [
+    "........................",
+    ".......##.....##........",
+    "......####...####.......",
+    "......#####.#####.......",
+    ".....#############......",
+    ".....##############.....",
+    ".....##ooooooo#####.....",
+    "....##oooooooooo###.....",
+    "....##oeooooooeo####....",
+    "....#ooeooooooeoo###....",
+    "..###oooo###ooooo####...",
+    "....#ooooo##ooooo###....",
+    "...##oooooooooooo###....",
+    "..#..##oooooooo###..#...",
+    "..........#####.........",
+    ".........#######........",
+    ".........########.......",
+    "........##########......",
+    ".......###########......",
+    ".......############.....",
+    ".......##.######.##.....",
+    "..........#######.......",
+    "...........###.##.......",
+    "........................"
+  ],
+  "workflow": {
+    "headline": "Agents write the code. I make the calls.",
+    "summary": "I code agentic, mostly with Claude Code on Opus. I know what I ship: agents speed up the writing, the decisions stay mine, and nothing is done until it is proven.",
+    "steps": [
+      {
+        "name": "Plan",
+        "text": "I read the code and choose the approach before any code is written."
+      },
+      {
+        "name": "Delegate",
+        "text": "Agents write the code and tests from my brief, in parallel."
+      },
+      {
+        "name": "Review",
+        "text": "I check every diff. Wrong direction goes back, not forward."
+      },
+      {
+        "name": "Prove",
+        "text": "Tests, typecheck, and build pass, plus screenshot and video evidence on every PR."
+      }
+    ],
+    "skill": {
+      "name": "coding-workflow-skills",
+      "url": "https://github.com/oriastanjung/coding-workflow-skills",
+      "install": "npx skills add oriastanjung/coding-workflow-skills"
+    }
+  },
+  "now": {
+    "summary": "Software Engineer at Quantum Teknologi since October 2024, owning work from design to deployment. Day to day I build AI agents with custom tools, MCP servers, and skills, plus RAG on Qdrant. Outside of that, I go deep on Go and backend craft.",
+    "learning": [
+      "Go, backend, and microservices",
+      "Domain-first modules: dto, controller, service, repository",
+      "Bun ORM, chi, Huma, Scalar, Redis, Asynq workers",
+      "SvelteKit with API codegen, type-safe across languages",
+      "Monorepos with justfile and go.work",
+      "Concurrency and practice on NeetCode and LeetCode"
+    ]
+  },
+  "product": {
+    "name": "Kinno",
+    "status": "Launched",
+    "summary": "WhatsApp AI agent for small businesses. It answers customers around the clock, sends product links, and logs leads.",
+    "url": "https://kinno.ai.id"
+  },
+  "contribution": {
+    "repo": "cathrynlavery/diagram-design",
+    "number": 408,
+    "status": "Merged",
+    "summary": "The packaged self-check now fails a diagram whose content falls outside its SVG viewBox, with 0 false positives on all 211 shipped diagrams.",
+    "url": "https://github.com/cathrynlavery/diagram-design/pull/408"
+  },
+  "repos": [
+    "caption-your-video",
+    "shadcn-ios",
+    "force-agy-cli-1m"
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "Quantum Teknologi",
+      "period": "Oct 2024 to now"
+    },
+    {
+      "role": "Fullstack Developer",
+      "company": "SORE Pixel Crafters",
+      "period": "Jul 2023 to Sep 2024"
+    },
+    {
+      "role": "Frontend Developer, division lead",
+      "company": "Maritim Muda Nusantara",
+      "period": "Feb 2023 to Jul 2023"
+    }
+  ],
+  "education": {
+    "degree": "B.Sc. Informatics Engineering",
+    "school": "Universitas Maritim Raja Ali Haji",
+    "gpa": "3.79",
+    "note": "Highest GPA in the 2020 cohort",
+    "thesis": "Thesis: preventing man-in-the-middle attacks with end-to-end encryption."
+  },
+  "stack": [
+    {
+      "group": "Languages",
+      "items": [
+        "TypeScript",
+        "Go",
+        "Python",
+        "Dart"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "Node.js",
+        "Bun",
+        "NestJS",
+        "Express",
+        "FastAPI",
+        "Flask",
+        "GraphQL",
+        "RabbitMQ",
+        "Kafka"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "Next.js",
+        "React",
+        "Remix",
+        "Vue",
+        "Nuxt",
+        "SvelteKit",
+        "Tailwind",
+        "Flutter"
+      ]
+    },
+    {
+      "group": "Data and infra",
+      "items": [
+        "PostgreSQL",
+        "MongoDB",
+        "MySQL",
+        "Redis",
+        "Supabase",
+        "Prisma",
+        "Docker",
+        "Kubernetes",
+        "GCP",
+        "Cloudflare"
+      ]
+    },
+    {
+      "group": "AI",
+      "items": [
+        "Claude Agent SDK",
+        "MCP",
+        "LangChain",
+        "LangGraph",
+        "RAG",
+        "Qdrant",
+        "OpenAI",
+        "Anthropic",
+        "Gemini"
+      ]
+    }
+  ],
+  "cta": "Open to software engineering roles in AI agents and backend systems."
+}
