@@ -52,7 +52,8 @@ for (const tile of tiles) {
   }
   tile.themed = svgs.light !== svgs.dark;
   tile.version = createHash("sha256").update(svgs.light + svgs.dark).digest("hex").slice(0, 8);
-  const files = tile.themed ? { [`${tile.key}-light.svg`]: svgs.light, [`${tile.key}-dark.svg`]: svgs.dark } : { [`${tile.key}.svg`]: svgs.light };
+  tile.file = (theme) => (tile.themed ? `${tile.key}-${theme}-${tile.version}.svg` : `${tile.key}-${tile.version}.svg`);
+  const files = tile.themed ? { [tile.file("light")]: svgs.light, [tile.file("dark")]: svgs.dark } : { [tile.file("light")]: svgs.light };
   for (const [name, svg] of Object.entries(files)) {
     const bytes = Buffer.byteLength(svg);
     if (bytes > MAX_CARD_BYTES) throw new Error(`${name} is ${bytes} bytes, over the ${MAX_CARD_BYTES} byte budget`);

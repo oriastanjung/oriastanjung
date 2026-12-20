@@ -6,10 +6,10 @@ const percent = (slot) => `${+((SLOT[slot] / SLOT.full) * 100).toFixed(2)}%`;
 
 function tileHtml(tile) {
   const size = percent(tile.slot), alt = escapeXml(tile.alt);
-  const url = (suffix) => `${CARD_DIR}/${tile.key}${suffix}.svg?v=${tile.version}`;
+  const url = (theme) => `${CARD_DIR}/${tile.file(theme)}`;
   const image = tile.themed
-    ? `<picture><source media="(prefers-color-scheme: dark)" srcset="${url("-dark")}"><img src="${url("-light")}" width="${size}" alt="${alt}"></picture>`
-    : `<img src="${url("")}" width="${size}" alt="${alt}">`;
+    ? `<picture><source media="(prefers-color-scheme: dark)" srcset="${url("dark")}"><img src="${url("light")}" width="${size}" alt="${alt}"></picture>`
+    : `<img src="${url("light")}" width="${size}" alt="${alt}">`;
   return tile.href ? `<a href="${escapeXml(tile.href)}">${image}</a>` : image;
 }
 
