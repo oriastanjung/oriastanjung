@@ -1,10 +1,11 @@
-export const SIGNAL = "#F25820";
-export const INK = "#130E0C";
-export const PAPER = "#F9F6F4";
+export const BRAND = "#304B8E";
+export const BRAND_LIGHT = "#8CAAEB";
+export const INK = "#0D0F15";
+export const PAPER = "#F5F7FA";
 
 export const THEMES = {
-  light: { name: "light", card: "#FDFBFA", stroke: "#E1DDDA", text: INK, muted: "#68625E", accent: "#D24011", mark: SIGNAL, cat: INK },
-  dark: { name: "dark", card: "#191513", stroke: "#322C29", text: "#F1EEEB", muted: "#A39D98", accent: SIGNAL, mark: SIGNAL, cat: "#7A726D" },
+  light: { name: "light", card: "#FBFCFE", stroke: "#DBDEE3", text: INK, muted: "#5F636C", accent: BRAND, mark: BRAND, onMark: PAPER, cat: INK },
+  dark: { name: "dark", card: "#13161C", stroke: "#2A2E36", text: "#ECEEF3", muted: "#9A9EA8", accent: BRAND_LIGHT, mark: BRAND_LIGHT, onMark: INK, cat: "#6C727E" },
 };
 
 export const SLOT = { full: 900, half: 450, third: 300 };

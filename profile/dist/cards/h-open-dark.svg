@@ -15,6 +15,6 @@
 <defs><clipPath id="card"><rect width="890" height="76"/></clipPath></defs>
 <g transform="translate(5 5)">
 <rect x="0.5" y="0.5" width="889" height="75" fill="none"/>
-<g clip-path="url(#card)"><g class="rise" style="animation-delay:0.00s"><text x="2" y="56" font-family="OG-display" font-size="34" letter-spacing="-1.53" fill="#F1EEEB">Built in the open</text></g></g>
+<g clip-path="url(#card)"><g class="rise" style="animation-delay:0.00s"><text x="2" y="56" font-family="OG-display" font-size="34" letter-spacing="-1.53" fill="#ECEEF3">Built in the open</text></g></g>
 </g>
 </svg>

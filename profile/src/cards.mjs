@@ -1,6 +1,6 @@
 import { fit, width, wrap } from "./fonts.mjs";
 import { arrow, enter, lines, rect, rule, stagger, text } from "./svg.mjs";
-import { INK, PAD, PAPER, SIGNAL, innerWidth } from "./theme.mjs";
+import { BRAND, BRAND_LIGHT, INK, PAD, PAPER, innerWidth } from "./theme.mjs";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const formatNumber = (value) => value.toLocaleString("en-US");
@@ -41,11 +41,11 @@ function hero({ profile }) {
   const pitch = wrap(profile.pitch, "heading", 23, 480, 3);
   const pitchTop = h - PAD - (pitch.length - 1) * 30 - 4;
   const body =
-    enter(text(PAD, PAD + 18, profile.role, { role: "label", size: 12, fill: INK, upper: true }), next()) +
-    enter(text(PAD - nameSize * 0.05, 206, profile.name, { role: "display", size: nameSize, fill: INK }), next()) +
-    enter(lines(PAD, pitchTop, pitch, 30, { role: "heading", size: 23, fill: INK }), next()) +
+    enter(text(PAD, PAD + 18, profile.role, { role: "label", size: 12, fill: PAPER, upper: true }), next()) +
+    enter(text(PAD - nameSize * 0.05, 206, profile.name, { role: "display", size: nameSize, fill: PAPER }), next()) +
+    enter(lines(PAD, pitchTop, pitch, 30, { role: "heading", size: 23, fill: PAPER }), next()) +
     pixelArt(profile.avatar, w - artSize - PAD + cell, (h - artSize) / 2, cell, { body: INK, face: PAPER, animated: true });
-  return { h, body, background: SIGNAL };
+  return { h, body, background: BRAND };
 }
 
 function workflow({ profile }, theme) {
@@ -180,9 +180,9 @@ function quote({ profile, snapshot }, theme) {
   const body =
     pixelArt(profile.avatar, PAD - cell, (h - artSize) / 2, cell, { body: theme.cat, face: PAPER, animated: true }) +
     enter(rect(bubbleLeft, bubbleTop, bubbleWidth, bubbleHeight, theme.mark) + `<g shape-rendering="crispEdges">${tail}</g>`, next(), "fade") +
-    enter(text(bubbleLeft + PAD, textTop, "The cat's quote of the day", { role: "label", size: 11, fill: INK, upper: true }), next()) +
-    enter(lines(bubbleLeft + PAD, textTop + 20 + lineHeight - 4, rows, lineHeight, { role: "heading", size, fill: INK }), next()) +
-    enter(text(bubbleLeft + PAD, textTop + 20 + rows.length * lineHeight + 28, snapshot.quote.author, { role: "body", size: 15, fill: INK }), next());
+    enter(text(bubbleLeft + PAD, textTop, "The cat's quote of the day", { role: "label", size: 11, fill: theme.onMark, upper: true }), next()) +
+    enter(lines(bubbleLeft + PAD, textTop + 20 + lineHeight - 4, rows, lineHeight, { role: "heading", size, fill: theme.onMark }), next()) +
+    enter(text(bubbleLeft + PAD, textTop + 20 + rows.length * lineHeight + 28, snapshot.quote.author, { role: "body", size: 15, fill: theme.onMark }), next());
   return { h, body, background: theme.card, stroke: theme.stroke };
 }
 
@@ -192,10 +192,10 @@ function product({ profile }) {
   const next = stagger();
   const summary = wrap(item.summary, "body", 16, w - PAD * 2, 3);
   const body =
-    enter(text(PAD, PAD + 12, `My product, ${item.status}`, { role: "label", size: 11, fill: SIGNAL, upper: true }), next()) +
+    enter(text(PAD, PAD + 12, `My product, ${item.status}`, { role: "label", size: 11, fill: BRAND_LIGHT, upper: true }), next()) +
     enter(text(PAD - 2, PAD + 70, item.name, { role: "display", size: 58, fill: PAPER }), next()) +
     enter(lines(PAD, PAD + 112, summary, 23, { role: "body", size: 16, fill: PAPER }), next()) +
-    enter(text(PAD, h - PAD, host(item.url), { role: "heading", size: 16, fill: SIGNAL }) + arrow(w - PAD - 18, h - PAD - 14, 18, SIGNAL), next());
+    enter(text(PAD, h - PAD, host(item.url), { role: "heading", size: 16, fill: BRAND_LIGHT }) + arrow(w - PAD - 18, h - PAD - 14, 18, BRAND_LIGHT), next());
   return { h, body, background: INK };
 }
 
@@ -299,10 +299,10 @@ function callToAction({ profile }) {
   const message = wrap(profile.cta, "display", messageSize, w - PAD * 3 - artSize, 3);
   const h = PAD + 40 + message.length * messageLineHeight + 70;
   const body =
-    enter(lines(PAD - 2, PAD + 40, message, messageLineHeight, { role: "display", size: messageSize, fill: INK }), next()) +
-    enter(text(PAD, h - PAD, profile.email, { role: "heading", size: 22, fill: INK }) + arrow(PAD + width(profile.email, "heading", 22) + 10, h - PAD - 17, 20, INK), next()) +
+    enter(lines(PAD - 2, PAD + 40, message, messageLineHeight, { role: "display", size: messageSize, fill: PAPER }), next()) +
+    enter(text(PAD, h - PAD, profile.email, { role: "heading", size: 22, fill: PAPER }) + arrow(PAD + width(profile.email, "heading", 22) + 10, h - PAD - 17, 20, PAPER), next()) +
     enter(pixelArt(profile.avatar, w - artSize - PAD + cell, h - artSize - PAD + cell * 2, cell, { body: INK, face: PAPER, animated: false }), next(), "fade");
-  return { h, body, background: SIGNAL };
+  return { h, body, background: BRAND };
 }
 
 const link = (label, url) => (theme) => {

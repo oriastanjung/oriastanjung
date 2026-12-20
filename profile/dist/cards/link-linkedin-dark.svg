@@ -14,7 +14,7 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="card"><rect width="440" height="104"/></clipPath></defs>
 <g transform="translate(5 5)">
-<rect x="0.5" y="0.5" width="439" height="103" fill="#191513" stroke="#322C29" stroke-width="1"/>
-<g clip-path="url(#card)"><g class="rise" style="animation-delay:0.00s"><text x="32" y="54" font-family="OG-heading" font-size="22" letter-spacing="-0.44" fill="#F1EEEB">LinkedIn</text><text x="32" y="78" font-family="OG-body" font-size="14" letter-spacing="-0.07" fill="#A39D98">linkedin.com/in/oriastanjung</text><path d="M390.4 58.6L403.6 45.4M394.36 45.4H403.6V54.64" fill="none" stroke="#F25820" stroke-width="2" stroke-linecap="square"/></g></g>
+<rect x="0.5" y="0.5" width="439" height="103" fill="#13161C" stroke="#2A2E36" stroke-width="1"/>
+<g clip-path="url(#card)"><g class="rise" style="animation-delay:0.00s"><text x="32" y="54" font-family="OG-heading" font-size="22" letter-spacing="-0.44" fill="#ECEEF3">LinkedIn</text><text x="32" y="78" font-family="OG-body" font-size="14" letter-spacing="-0.07" fill="#9A9EA8">linkedin.com/in/oriastanjung</text><path d="M390.4 58.6L403.6 45.4M394.36 45.4H403.6V54.64" fill="none" stroke="#8CAAEB" stroke-width="2" stroke-linecap="square"/></g></g>
 </g>
 </svg>
