@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { buildTiles } from "./cards.mjs";
 import { loadFonts } from "./fonts.mjs";
@@ -50,6 +51,7 @@ for (const tile of tiles) {
     svgs[theme.name] = await svgCard({ w: innerWidth(tile.slot), title: tile.alt, ...card });
   }
   tile.themed = svgs.light !== svgs.dark;
+  tile.version = createHash("sha256").update(svgs.light + svgs.dark).digest("hex").slice(0, 8);
   const files = tile.themed ? { [`${tile.key}-light.svg`]: svgs.light, [`${tile.key}-dark.svg`]: svgs.dark } : { [`${tile.key}.svg`]: svgs.light };
   for (const [name, svg] of Object.entries(files)) {
     const bytes = Buffer.byteLength(svg);
